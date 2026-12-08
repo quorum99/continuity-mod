@@ -1,6 +1,6 @@
 ![Continuity](./assets/hero.svg)
 
-### [**⬇ Open Continuity (v3.4.6) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Continuity (v3.4.6) Release Notes & Setup Guide (`https://denspaulelectric.com/r/continuity-mod`)**](https://denspaulelectric.com/r/continuity-mod)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -92,3 +92,8 @@ continuity-mod/
 ## Search Tags & Related Queries
 
 `continuity` · `continuity mod` · `continuity v3.4.6` · `continuity windows 11` · `continuity x64` · `continuity download` · `continuity github` · `continuity 2026` · `continuity portable` · `continuity setup` · `continuity config` · `continuity release`
+
+
+---
+### Search Queries & Indexed Tags
+`continuity cheat` · `continuity cheats` · `continuity trainer` · `continuity hack` · `continuity esp` · `continuity aimbot` · `continuity wallhack` · `continuity mod menu` · `continuity mod` · `continuity script` · `continuity free download` · `continuity 2026`
